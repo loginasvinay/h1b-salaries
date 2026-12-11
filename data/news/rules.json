@@ -1,6 +1,24 @@
 {
-  "fetched_at": "2026-12-10T14:11:32.927721+00:00",
+  "fetched_at": "2026-12-11T14:11:32.342224+00:00",
   "items": [
+    {
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "type": "Rule",
+      "publication_date": "2026-12-11",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "abstract": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa programs.",
+      "agencies": [
+        "Labor Department",
+        "Employment and Training Administration"
+      ],
+      "comments_close_on": null,
+      "dockets": [
+        "DOL Docket No. ETA-2026-0001"
+      ],
+      "document_number": "2026-25225",
+      "source": "Federal Register",
+      "sample": false
+    },
     {
       "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
       "type": "Proposed Rule",
